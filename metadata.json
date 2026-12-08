@@ -1,0 +1,6 @@
+{
+  "name": "GyanDrishti AI (ज्ञानदृष्टि AI)",
+  "description": "AI-powered Vernacular Study Lab, Textbook Photo Explainer, Visual Mind-Map Studio & Offline Exam Paper Generator for Class 9-12 Indian students transitioning to English-medium NCERT curricula. Built solo by Prince Vishwakarma for NIC 2.0.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
